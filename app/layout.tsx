@@ -1,0 +1,1 @@
+import "./globals.css"; import {Fraunces,Manrope} from "next/font/google"; const f=Fraunces({subsets:["latin"],variable:"--serif"}); const m=Manrope({subsets:["latin"],variable:"--sans"}); export default function L({children}:{children:React.ReactNode}){return <html lang="en"><body className={`${f.variable} ${m.variable}`}>{children}</body></html>}
