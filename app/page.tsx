@@ -44,7 +44,7 @@ const t = {
     steps: ["Gentle Cleanser", "Glow Serum", "Barrier Cream", "SPF 50 Invisible"],
     featured: "AS FEATURED IN",
     partners: ["VOGUE Arabia", "Harper's BAZAAR", "ELLE", "Grazia", "Cosmopolitan ME"],
-    treatA: "Treatments", treatB: "thoughtfully chosen",
+    featLabel: "FEATURES", treatA: "Treatments", treatB: "thoughtfully chosen", whyA: "Why us", whyB: "over everyone else",
     ritual: ["Cleanse gently", "Treat with serum", "Protect every morning"],
     products: [
       ["Glow Serum", "Step 2 · Vitamin C", "AED 189", "Bestseller"],
@@ -106,7 +106,7 @@ const t = {
     steps: ["المنظف اللطيف", "سيروم الإشراق", "كريم الحاجز", "واقي الشمس ٥٠"],
     featured: "ظهرنا في",
     partners: ["فوغ العربية", "هاربرز بازار", "إيل", "غرازيا", "كوزموبوليتان الشرق الأوسط"],
-    treatA: "علاجات", treatB: "مختارة بعناية",
+    featLabel: "المميزات", treatA: "علاجات", treatB: "مختارة بعناية", whyA: "لماذا نحن", whyB: "وليس غيرنا",
     ritual: ["نظّفي بلطف", "عالجي بالسيروم", "احمي بشرتك كل صباح"],
     products: [
       ["سيروم الإشراق", "الخطوة ٢ · فيتامين C", "١٨٩ درهم", "الأكثر مبيعاً"],
@@ -188,9 +188,9 @@ export default function Page() {
 
   return (
     <main dir={L.dir} className={ar ? "ar" : ""}>
-      <section className="hero">
+      <section id="hero" data-section="hero" className="hero">
         <img className="heroImg" src={img.hero} alt="" />
-        <nav>
+        <nav data-section="nav">
           <span className="burger">☰</span>
           <span className="navLinks">{L.nav.map((n) => <a key={n} href="#shop">{n}</a>)}</span>
           <b className="logo">✦ NOORÉ</b>
@@ -218,12 +218,13 @@ export default function Page() {
 
       <div className="marquee" aria-hidden><div>{Array(2).fill(L.steps.join(" ✦ ") + " ✦ ").join("")}</div></div>
 
-      <section className="partners rv">
+      <section id="partners" data-section="partners" className="partners rv">
         <small>{L.featured}</small>
         <div>{L.partners.map((x) => <span key={x}>{x}</span>)}</div>
       </section>
 
-      <section id="shop" className="sec cream leafBg">
+      <section id="shop" data-section="features" className="sec cream leafBg">
+        <p className="secLabel rv">{L.featLabel}</p>
         <h2 className="rv">{L.treatA}<br /><em>{L.treatB}</em></h2>
         <div className="ritual">
           {img.ritual.map((s, i) => (
@@ -253,7 +254,7 @@ export default function Page() {
         {cart > 0 && <p className="cartNote">🛍 {cart} · {L.add}</p>}
       </section>
 
-      <section className="sec cream">
+      <section id="doctors" data-section="doctors" className="sec cream">
         <div className="headRow rv">
           <h2>{L.handsA}<br /><em>{L.handsB}</em></h2>
           <p>{L.handsCopy}</p>
@@ -266,6 +267,10 @@ export default function Page() {
             </figure>
           ))}
         </div>
+      </section>
+
+      <section id="why-us" data-section="why-us" className="sec cream whySec">
+        <h2 className="rv">{L.whyA}<br /><em>{L.whyB}</em></h2>
         <div className="why">
           {L.why.map((x, i) => (
             <div className="whyCard rv" key={x[0]} style={{ transitionDelay: i * 0.1 + "s" }}>
@@ -275,7 +280,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="sec dark">
+      <section id="reviews" data-section="reviews" className="sec dark">
         <div className="headRow rv">
           <h2>{L.revA}<br /><em>{L.revB}</em></h2>
           <p>{L.revCopy}</p>
@@ -302,7 +307,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="sec cream faqSec">
+      <section id="faq" data-section="faq" className="sec cream faqSec">
         <h2 className="rv">{L.faqA}<br /><em>{L.faqB}</em></h2>
         <div>
           {L.faqs.map((f, i) => (
@@ -316,7 +321,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="cta">
+      <section id="cta" data-section="cta" className="cta">
         <img src={img.cta} alt="" />
         <div className="rv">
           <h2>{L.ctaA}<br /><em>{L.ctaB}</em></h2>
@@ -324,7 +329,7 @@ export default function Page() {
         </div>
       </section>
 
-      <footer>
+      <footer data-section="footer">
         <div className="footTop">
           <div className="footBrand">
             <b className="footLogo">✦ NOORÉ</b>
