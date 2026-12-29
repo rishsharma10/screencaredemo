@@ -172,15 +172,33 @@ export default function Page() {
   useEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = L.dir;
-    const o = new IntersectionObserver(
-      (e) => e.forEach((x) => x.isIntersecting && x.target.classList.add("in")),
-      { threshold: 0.02, rootMargin: "0px 0px 18% 0px" }
-    );
-    document.querySelectorAll(".rv,.clip,.imgAnim").forEach((el) => o.observe(el));
+    const els = Array.from(document.querySelectorAll<HTMLElement>(".rv,.clip,.imgAnim"));
+    const reveal = (el: Element) => { el.classList.remove("pre"); el.classList.add("in"); };
+    // Visible by default: only hide elements still below the fold, so a JS/observer
+    // failure can never leave sections blank.
+    els.forEach((el) => {
+      if (el.getBoundingClientRect().top > window.innerHeight * 0.92) {
+        el.classList.remove("in"); el.classList.add("pre");
+      } else reveal(el);
+    });
+    let o: IntersectionObserver | null = null;
+    if ("IntersectionObserver" in window) {
+      o = new IntersectionObserver(
+        (e) => e.forEach((x) => x.isIntersecting && reveal(x.target)),
+        { threshold: 0, rootMargin: "0px 0px -5% 0px" }
+      );
+      els.forEach((el) => el.classList.contains("pre") && o!.observe(el));
+    } else els.forEach(reveal);
+    // Scroll fallback in case observer misses (iOS Safari / fast scroll)
+    const check = () => els.forEach((el) => {
+      if (el.classList.contains("pre") && el.getBoundingClientRect().top < window.innerHeight * 0.95) reveal(el);
+    });
+    addEventListener("scroll", check, { passive: true });
+    check();
     const on = () =>
       document.documentElement.style.setProperty("--sy", String(window.scrollY));
     addEventListener("scroll", on, { passive: true });
-    return () => { o.disconnect(); removeEventListener("scroll", on); };
+    return () => { o?.disconnect(); removeEventListener("scroll", on); removeEventListener("scroll", check); };
   }, [lang, L.dir]);
 
   const scrollRev = (d: number) =>

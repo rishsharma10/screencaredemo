@@ -204,3 +204,15 @@ footer{background:#f6efe0;color:#4a0e20;padding:80px 4vw 34px}
 .team figure.clip,.revCard.rv{will-change:transform,opacity,clip-path}
 @media(max-width:640px){.hero{padding-bottom:30vh}.heroCopy{margin-top:4vh}.mega{font-size:19vw;bottom:11vh}.heroSteps{bottom:3vh}}
 @media(min-width:641px) and (max-height:800px){.heroCopy{margin-top:2vh}.heroTitle{font-size:52px}.mega{font-size:12vw}}
+
+/* VISIBLE-BY-DEFAULT FAILSAFE: content must never stay hidden if JS/observer fails.
+   Hidden state only via .pre, added by JS to below-fold elements only. */
+.rv{opacity:1;transform:none}
+.rv.pre{opacity:0;transform:translateY(50px)}
+.rv.in{opacity:1;transform:none}
+.clip{clip-path:inset(0 0 0 0)}
+.clip.pre{clip-path:inset(100% 0 0 0)}
+.clip.in{clip-path:inset(0 0 0 0)}
+.imgAnim img{transform:scale(1)}
+.imgAnim.pre img{transform:scale(1.18)}
+.imgAnim.in img{transform:scale(1)}
