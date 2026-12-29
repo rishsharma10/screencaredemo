@@ -176,7 +176,7 @@ export default function Page() {
       (e) => e.forEach((x) => x.isIntersecting && x.target.classList.add("in")),
       { threshold: 0.02, rootMargin: "0px 0px 18% 0px" }
     );
-    document.querySelectorAll(".rv,.clip").forEach((el) => o.observe(el));
+    document.querySelectorAll(".rv,.clip,.imgAnim").forEach((el) => o.observe(el));
     const on = () =>
       document.documentElement.style.setProperty("--sy", String(window.scrollY));
     addEventListener("scroll", on, { passive: true });
@@ -230,14 +230,14 @@ export default function Page() {
         <h2 className="treatTitle">{L.featuresTitle}<br /><em>{L.treatA} {L.treatB}</em></h2>
         <div className="ritual">
           {img.ritual.map((s, i) => (
-            <figure className="clip in" key={i} style={{ transitionDelay: i * 0.15 + "s" }}>
+            <figure className="clip imgAnim" key={i} style={{ transitionDelay: i * 0.15 + "s" }}>
               <img src={s} alt="" /><figcaption>{L.ritual[i]}</figcaption>
             </figure>
           ))}
         </div>
         <div className="grid">
           {L.products.map((p, i) => (
-            <article className="card rv in" key={p[0]} style={{ transitionDelay: i * 0.1 + "s" }}>
+            <article className="card rv imgAnim" key={p[0]} style={{ transitionDelay: i * 0.1 + "s" }}>
               <div className="cardImg">
                 <img src={img.p[i]} alt={p[0]} />
                 <span className="badge">{p[3]}</span>
@@ -263,7 +263,7 @@ export default function Page() {
         </div>
         <div className="team">
           {img.team.map((s, i) => (
-            <figure key={i} className={i === 2 ? "wide" : ""}>
+            <figure key={i} className={"clip imgAnim "+(i===2?"wide":"")} style={{transitionDelay:i*0.12+"s"}}>
               <img src={s} alt={L.team[i][0]} />
               <figcaption><b>{L.team[i][0]}</b><small>{L.team[i][1]}</small></figcaption>
             </figure>
@@ -289,7 +289,7 @@ export default function Page() {
         </div>
         <div className="revTrack" ref={revRef}>
           {L.reviews.map((r, i) => (
-            <article className="revCard" key={r[0]}>
+            <article className="revCard rv imgAnim" key={r[0]} style={{transitionDelay:i*0.12+"s"}}>
               <div className="revImg">
                 <img src={img.rev[i]} alt={r[0]} />
                 <span className="play">▶</span>
@@ -323,9 +323,9 @@ export default function Page() {
         </div>
       </section>
 
-      <section id="cta" data-section="cta" className="cta">
+      <section id="cta" data-section="cta" className="cta clip imgAnim">
         <img src={img.cta} alt="" />
-        <div className="rv in">
+        <div className="rv">
           <p className="secLabel ctaLabel">{L.ctaLabel}</p>
           <h2>{L.ctaA}<br /><em>{L.ctaB}</em></h2>
           <a className="pill big" href="#shop">{L.ctaBtn}</a>
