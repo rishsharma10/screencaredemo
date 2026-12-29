@@ -35,16 +35,16 @@ const img = {
 
 const t = {
   en: {
-    dir: "ltr", langBtn: "العربية", book: "Book Appointment",
-    nav: ["Shop", "Treatments", "Reviews", "FAQ"],
+    dir: "ltr", langBtn: "العربية", book: "Contact us",
+    nav: ["Features", "Pricing", "How it Works", "Integrations", "FAQs"],
     heroCopy: "Doctor-led care, honest advice and results that look like you, only more rested.",
-    explore: "Explore treatments",
+    explore: "Download Now", signup: "Sign Up Free", heroBadge: "Trusted by 2,400+ UAE customers", heroTitle: "Skin that feels like light", partnersLabel: "PARTNERS SECTION", featuresTitle: "Features Section", whyTitle: "Why Us Section", reviewTitle: "Review Section", faqTitle: "FAQ Section", ctaLabel: "CTA Section",
     chipName: "Glow Serum", chipSub: "Step 2 · Vitamin C",
     heroNote: "Four simple steps, chosen by dermatologists for everyday UAE skin.",
     steps: ["Gentle Cleanser", "Glow Serum", "Barrier Cream", "SPF 50 Invisible"],
-    featured: "AS FEATURED IN",
+    featured: "PARTNERS SECTION",
     partners: ["VOGUE Arabia", "Harper's BAZAAR", "ELLE", "Grazia", "Cosmopolitan ME"],
-    featLabel: "FEATURES", treatA: "Treatments", treatB: "thoughtfully chosen", whyA: "Why us", whyB: "over everyone else",
+    featLabel: "Features Section", treatA: "Treatments", treatB: "thoughtfully chosen", whyA: "Why Us Section", whyB: "over everyone else",
     ritual: ["Cleanse gently", "Treat with serum", "Protect every morning"],
     products: [
       ["Glow Serum", "Step 2 · Vitamin C", "AED 189", "Bestseller"],
@@ -58,7 +58,7 @@ const t = {
     team: [
       ["Dr. Layla Aziz", "Skin Specialist"],
       ["Dr. Sara Nasser", "Aesthetic Physician"],
-      ["Dr. Noor Haddad", "Founder & Lead Dermatologist"],
+      ["Dr. Mira Haddad", "Founder & Lead Dermatologist"],
       ["Dr. Omar Farouk", "Dermatologist"],
       ["Dr. Hana Khalil", "Laser Specialist"],
     ],
@@ -68,7 +68,7 @@ const t = {
       ["Arabic + English", "Full RTL store and support in your language."],
       ["30-day glow guarantee", "Love your skin or we make it right."],
     ],
-    revA: "Real client", revB: "reviews, real glow",
+    revA: "Review Section", revB: "real reviews, real glow",
     revCopy: "★★★★★ 4.9 from 2,400+ verified UAE customers.",
     reviews: [
       ["Aisha · Dubai", "My pigmentation faded in four weeks. The serum feels like luxury."],
@@ -77,36 +77,36 @@ const t = {
       ["Mariam · Dubai", "The ritual is simple. Four steps and my makeup sits better."],
     ],
     verified: "Verified buyer",
-    faqA: "Questions,", faqB: "answered",
+    faqA: "FAQ Section", faqB: "questions, answered",
     faqs: [
       ["Is it suitable for sensitive skin?", "Yes. Patch test first; the barrier range is fragrance-free and dermatologist reviewed."],
       ["Do you deliver across the UAE?", "Yes, 1–3 days with cash on delivery and Arabic + English tracking."],
       ["Can I shop in Arabic?", "Yes. Tap العربية above for a full right-to-left store experience."],
       ["What if it does not work for me?", "Every order is covered by our 30-day glow guarantee."],
     ],
-    ctaA: "Your glow ritual", ctaB: "starts today", ctaBtn: "Shop bestsellers",
+    ctaA: "Your glow ritual", ctaB: "starts today", ctaBtn: "Get started",
     footTag: "Premium skincare for UAE skin — heat, sun and city life.",
     footCols: [
-      ["Shop", ["Bestsellers", "Serums", "Moisturisers", "SPF"]],
-      ["Help", ["Delivery", "Returns", "Track order", "Contact"]],
-      ["Company", ["About", "Our doctors", "Reviews", "FAQ"]],
-      ["Legal", ["Privacy", "Terms", "Cookies"]],
+      ["Essential Links", ["Features", "Pricing", "How it Works", "Integrations", "FAQs"]],
+      ["Social Media", ["Instagram", "TikTok", "YouTube"]],
+      ["Legal", ["Privacy Policy", "Terms", "Cookies"]],
+      ["Contact", ["Talk to Us", "Delivery", "Returns", "Track order"]],
     ] as [string, string[]][],
-    news: "Get 10% off your first ritual", emailPh: "Your email", join: "Join",
-    rights: "© 2026 NOORÉ. Demo concept · Prices and reviews are placeholders",
+    news: "Get 10% off your first ritual", emailPh: "Your email", join: "Talk to Us",
+    rights: "© 2026 VELORA. Demo concept · Prices and reviews are placeholders",
     social: ["Instagram", "TikTok", "YouTube"],
   },
   ar: {
-    dir: "rtl", langBtn: "English", book: "احجزي موعدك",
-    nav: ["المتجر", "العلاجات", "الآراء", "الأسئلة"],
+    dir: "rtl", langBtn: "English", book: "تواصلي معنا",
+    nav: ["المميزات", "الأسعار", "كيف يعمل", "التكاملات", "الأسئلة الشائعة"],
     heroCopy: "رعاية بإشراف طبي ونصائح صادقة ونتائج تبدو طبيعية، وكأنك أكثر راحة وإشراقاً.",
-    explore: "اكتشفي العلاجات",
+    explore: "حمّلي الآن", signup: "سجّلي مجاناً", heroBadge: "موثوق من أكثر من ٢٤٠٠ عميلة في الإمارات", heroTitle: "بشرة تشعر كالنور", partnersLabel: "قسم الشركاء", featuresTitle: "قسم المميزات", whyTitle: "قسم لماذا نحن", reviewTitle: "قسم الآراء", faqTitle: "قسم الأسئلة الشائعة", ctaLabel: "قسم الدعوة",
     chipName: "سيروم الإشراق", chipSub: "الخطوة ٢ · فيتامين C",
     heroNote: "أربع خطوات بسيطة اختارها أطباء الجلد لبشرة الإمارات كل يوم.",
     steps: ["المنظف اللطيف", "سيروم الإشراق", "كريم الحاجز", "واقي الشمس ٥٠"],
-    featured: "ظهرنا في",
+    featured: "قسم الشركاء",
     partners: ["فوغ العربية", "هاربرز بازار", "إيل", "غرازيا", "كوزموبوليتان الشرق الأوسط"],
-    featLabel: "المميزات", treatA: "علاجات", treatB: "مختارة بعناية", whyA: "لماذا نحن", whyB: "وليس غيرنا",
+    featLabel: "قسم المميزات", treatA: "علاجات", treatB: "مختارة بعناية", whyA: "قسم لماذا نحن", whyB: "وليس غيرنا",
     ritual: ["نظّفي بلطف", "عالجي بالسيروم", "احمي بشرتك كل صباح"],
     products: [
       ["سيروم الإشراق", "الخطوة ٢ · فيتامين C", "١٨٩ درهم", "الأكثر مبيعاً"],
@@ -130,7 +130,7 @@ const t = {
       ["العربية + الإنجليزية", "متجر كامل من اليمين لليسار ودعم بلغتك."],
       ["ضمان الإشراق ٣٠ يوماً", "أحبّي بشرتك أو نصلح الأمر لك."],
     ],
-    revA: "آراء حقيقية", revB: "من عميلاتنا",
+    revA: "قسم الآراء", revB: "آراء حقيقية من عميلاتنا",
     revCopy: "★★★★★ ٤٫٩ من أكثر من ٢٤٠٠ عميلة موثّقة في الإمارات.",
     reviews: [
       ["عائشة · دبي", "خفّت التصبغات خلال أربعة أسابيع. السيروم يبدو فاخراً."],
@@ -139,23 +139,23 @@ const t = {
       ["مريم · دبي", "الروتين بسيط. أربع خطوات ومكياجي أصبح أجمل."],
     ],
     verified: "مشترية موثّقة",
-    faqA: "أسئلتك،", faqB: "مجاب عنها",
+    faqA: "قسم الأسئلة الشائعة", faqB: "أسئلتك مجاب عنها",
     faqs: [
       ["هل يناسب البشرة الحساسة؟", "نعم. جرّبي أولاً على منطقة صغيرة؛ مجموعة الحاجز خالية من العطور وبمراجعة أطباء الجلد."],
       ["هل توصلون لجميع الإمارات؟", "نعم، خلال ١–٣ أيام مع الدفع عند الاستلام وتتبع بالعربية والإنجليزية."],
       ["هل يمكنني التسوق بالعربية؟", "نعم. اضغطي «العربية» في الأعلى لتجربة متجر كاملة من اليمين لليسار."],
       ["ماذا لو لم يناسبني المنتج؟", "كل طلب مشمول بضمان الإشراق لمدة ٣٠ يوماً."],
     ],
-    ctaA: "روتين إشراقك", ctaB: "يبدأ اليوم", ctaBtn: "تسوّقي الأكثر مبيعاً",
+    ctaA: "روتين إشراقك", ctaB: "يبدأ اليوم", ctaBtn: "ابدئي الآن",
     footTag: "عناية فاخرة ببشرة الإمارات — الحرارة والشمس وحياة المدينة.",
     footCols: [
-      ["المتجر", ["الأكثر مبيعاً", "السيرومات", "المرطبات", "واقي الشمس"]],
-      ["المساعدة", ["التوصيل", "الإرجاع", "تتبع الطلب", "تواصلي معنا"]],
-      ["الشركة", ["من نحن", "أطباؤنا", "الآراء", "الأسئلة"]],
-      ["القانوني", ["الخصوصية", "الشروط", "ملفات الارتباط"]],
+      ["روابط أساسية", ["المميزات", "الأسعار", "كيف يعمل", "التكاملات", "الأسئلة الشائعة"]],
+      ["وسائل التواصل", ["إنستغرام", "تيك توك", "يوتيوب"]],
+      ["القانوني", ["سياسة الخصوصية", "الشروط", "ملفات الارتباط"]],
+      ["تواصل", ["تحدثي معنا", "التوصيل", "الإرجاع", "تتبع الطلب"]],
     ] as [string, string[]][],
-    news: "احصلي على خصم ١٠٪ على أول روتين", emailPh: "بريدك الإلكتروني", join: "اشتركي",
-    rights: "© ٢٠٢٦ NOORÉ. مفهوم تجريبي · الأسعار والآراء توضيحية",
+    news: "احصلي على خصم ١٠٪ على أول روتين", emailPh: "بريدك الإلكتروني", join: "تحدثي معنا",
+    rights: "© ٢٠٢٦ VELORA. مفهوم تجريبي · الأسعار والآراء توضيحية",
     social: ["إنستغرام", "تيك توك", "يوتيوب"],
   },
 };
@@ -174,7 +174,7 @@ export default function Page() {
     document.documentElement.dir = L.dir;
     const o = new IntersectionObserver(
       (e) => e.forEach((x) => x.isIntersecting && x.target.classList.add("in")),
-      { threshold: 0.12 }
+      { threshold: 0.02, rootMargin: "0px 0px 18% 0px" }
     );
     document.querySelectorAll(".rv,.clip").forEach((el) => o.observe(el));
     const on = () =>
@@ -193,22 +193,24 @@ export default function Page() {
         <nav data-section="nav">
           <span className="burger">☰</span>
           <span className="navLinks">{L.nav.map((n) => <a key={n} href="#shop">{n}</a>)}</span>
-          <b className="logo">✦ NOORÉ</b>
+          <b className="logo">✦ VELORA</b>
           <span className="navR">
             <button onClick={() => setLang(ar ? "en" : "ar")}>{L.langBtn}</button>
             <a className="pill" href="#shop">{L.book}</a>
           </span>
         </nav>
         <div className="heroCopy rv in">
+          <small className="heroBadge">{L.heroBadge}</small>
+          <h2 className="heroTitle">{L.heroTitle}</h2>
           <p>{L.heroCopy}</p>
-          <a className="ghost" href="#shop">{L.explore}</a>
+          <span className="heroBtns"><a className="pill" href="#shop">{L.explore}</a><a className="ghost" href="#shop">{L.signup}</a></span>
         </div>
         <div className="chip float">
           <img src={img.chip} alt="" />
           <div><b>{L.chipName}</b><small>{L.chipSub}</small></div>
         </div>
         <h1 className="mega" dir="ltr">
-          {"NOORE".split("").map((c, i) => (
+          {"VELORA".split("").map((c, i) => (
             <span key={i} style={{ animationDelay: i * 0.09 + "s" }}>{c}</span>
           ))}
         </h1>
@@ -224,18 +226,18 @@ export default function Page() {
       </section>
 
       <section id="shop" data-section="features" className="sec cream leafBg">
-        <p className="secLabel rv">{L.featLabel}</p>
-        <h2 className="rv">{L.treatA}<br /><em>{L.treatB}</em></h2>
+        <p className="secLabel">{L.featLabel}</p>
+        <h2 className="treatTitle">{L.featuresTitle}<br /><em>{L.treatA} {L.treatB}</em></h2>
         <div className="ritual">
           {img.ritual.map((s, i) => (
-            <figure className="clip" key={i} style={{ transitionDelay: i * 0.15 + "s" }}>
+            <figure className="clip in" key={i} style={{ transitionDelay: i * 0.15 + "s" }}>
               <img src={s} alt="" /><figcaption>{L.ritual[i]}</figcaption>
             </figure>
           ))}
         </div>
         <div className="grid">
           {L.products.map((p, i) => (
-            <article className="card rv" key={p[0]} style={{ transitionDelay: i * 0.1 + "s" }}>
+            <article className="card rv in" key={p[0]} style={{ transitionDelay: i * 0.1 + "s" }}>
               <div className="cardImg">
                 <img src={img.p[i]} alt={p[0]} />
                 <span className="badge">{p[3]}</span>
@@ -245,7 +247,7 @@ export default function Page() {
                 >{added === i ? L.added : "+ " + L.add}</button>
               </div>
               <div className="cardMeta">
-                <div><h3>{p[0]}</h3><p>{p[1]}</p></div>
+                <div><small className="featTag">{L.featLabel} {i + 1}</small><h3>{p[0]}</h3><p>{p[1]}</p></div>
                 <b className="price">{p[2]}</b>
               </div>
             </article>
@@ -323,7 +325,8 @@ export default function Page() {
 
       <section id="cta" data-section="cta" className="cta">
         <img src={img.cta} alt="" />
-        <div className="rv">
+        <div className="rv in">
+          <p className="secLabel ctaLabel">{L.ctaLabel}</p>
           <h2>{L.ctaA}<br /><em>{L.ctaB}</em></h2>
           <a className="pill big" href="#shop">{L.ctaBtn}</a>
         </div>
@@ -332,7 +335,7 @@ export default function Page() {
       <footer data-section="footer">
         <div className="footTop">
           <div className="footBrand">
-            <b className="footLogo">✦ NOORÉ</b>
+            <b className="footLogo">✦ VELORA</b>
             <p>{L.footTag}</p>
             <p className="news">{L.news}</p>
             <form className="newsForm" onSubmit={(e) => e.preventDefault()}>
@@ -346,7 +349,7 @@ export default function Page() {
             ))}
           </div>
         </div>
-        <b className="megaFoot" dir="ltr">NOORÉ</b>
+        <b className="megaFoot" dir="ltr">VELORA</b>
         <div className="footBar">
           <small>{L.rights}</small>
           <span>{L.social.map((s) => <a key={s} href="#shop">{s}</a>)}</span>

@@ -181,3 +181,11 @@ footer{background:#f6efe0;color:#4a0e20;padding:80px 4vw 34px}
 .secLabel{text-align:center;letter-spacing:.35em;font-size:12px;font-weight:700;opacity:.55;margin:0 0 14px}
 .whySec{padding-top:20px}
 @media(max-width:640px){.sec{padding:64px 18px}.whySec{padding-top:8px}}
+.heroBadge{display:inline-block;background:rgba(255,247,234,.92);color:#4a0e20;padding:7px 12px;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.heroTitle{color:#fff7ea;font-size:clamp(42px,5vw,68px);margin:18px 0 14px}
+.heroBtns{display:flex;gap:10px;flex-wrap:wrap}.heroBtns .ghost{margin-top:0}
+.treatTitle{color:#4a0e20;opacity:1!important;transform:none!important}
+#shop .secLabel{color:#4a0e20;opacity:.75}
+.featTag{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.55;margin-bottom:5px}
+.ctaLabel{text-align:start;color:#fff;opacity:.85}
+@media(max-width:640px){.heroCopy{max-width:92vw}.heroTitle{font-size:44px}.treatTitle{font-size:42px}}
